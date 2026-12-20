@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Ham ilan verisi ve URL/Ilan No iceren ozel dosyalar GITHUB'A GIRMEZ (ders kurali)
+data/raw/
+data/private/
+# Uygulamanin urettigi gecici surumler
+data/runtime/
+# Gecici
+*.log
+.DS_Store
+
+# Ozel rapor (Ek A: URL ve Ilan No icerir) GITHUB/ZENODO ye girmez
+report/*.docx
+report/*.pdf
+scripts/make_demo_data.py

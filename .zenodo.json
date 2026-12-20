@@ -1,0 +1,16 @@
+{
+  "title": "ParselPusula: Karar Destek için CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme Sistemi",
+  "upload_type": "software",
+  "description": "Çorlu (Tekirdağ) için CBS ve makine öğrenmesi tabanlı arsa değerleme karar destek sistemi (CME434 Coğrafi Bilgi Sistemleri / BSM419, Karabük Üniversitesi). Danışman: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab. Ham ilan verisi, URL ve İlan No yayımlanmamıştır.",
+  "creators": [
+    {"name": "Coşar, Mehmet Ömer", "affiliation": "Karabük Üniversitesi"},
+    {"name": "Akkaya, Kezban Gizem", "affiliation": "Karabük Üniversitesi"},
+    {"name": "Bayram, Rüveyda", "affiliation": "Karabük Üniversitesi"}
+  ],
+  "contributors": [
+    {"name": "Abujayyab, Sohaib K. M.", "type": "Supervisor", "affiliation": "Karabük Üniversitesi"}
+  ],
+  "keywords": ["CBS", "arsa değerleme", "makine öğrenmesi", "SHAP", "Streamlit", "Çorlu"],
+  "license": "MIT",
+  "language": "tur"
+}

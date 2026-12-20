@@ -1,0 +1,11 @@
+{
+  "goruntu_tarihi": "2026-07-20",
+  "ortalama_bulut_yuzdesi": 0.001579,
+  "kaynak": "COPERNICUS/S2_SR_HARMONIZED",
+  "bounds_lonlat": [
+    27.6127303,
+    41.0026102,
+    28.02334,
+    41.2258017
+  ]
+}

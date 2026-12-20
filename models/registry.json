@@ -1,0 +1,15 @@
+[
+  {
+    "model": "LightGBM",
+    "n": 300,
+    "cv_r2": 0.17496305757291053,
+    "cv_rmse": 9040.115615469333,
+    "test_r2": 0.04689945205471302,
+    "test_rmse": 10550.545959351452,
+    "veri": "ilk egitim",
+    "demo": false,
+    "version": "v001",
+    "file": "model_v001.joblib",
+    "date": "2026-12-20 17:13"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "Rastgele Orman (RF)": {
+    "n_estimators": 200,
+    "min_samples_leaf": 8,
+    "max_features": 0.8,
+    "max_depth": 16
+  },
+  "XGBoost": {
+    "subsample": 0.6,
+    "reg_lambda": 5,
+    "n_estimators": 200,
+    "min_child_weight": 5,
+    "max_depth": 3,
+    "learning_rate": 0.02,
+    "colsample_bytree": 0.7
+  },
+  "LightGBM": {
+    "subsample": 1.0,
+    "reg_lambda": 0.0,
+    "num_leaves": 48,
+    "n_estimators": 600,
+    "min_child_samples": 20,
+    "learning_rate": 0.02,
+    "colsample_bytree": 0.7
+  },
+  "Ridge (taban)": {}
+}

@@ -1,0 +1,22 @@
+# Web uygulamasi + model icin gerekenler (Streamlit Cloud bu dosyayi okur)
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+lightgbm
+shap
+geopandas
+shapely
+pyproj
+pyogrio
+rasterio
+libpysal
+esda
+matplotlib
+plotly
+folium
+streamlit
+streamlit-folium
+joblib
+pillow

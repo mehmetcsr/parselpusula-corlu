@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Bu yazılım/veri için atıf yaparken aşağıdaki bilgiyi kullanın."
+title: "ParselPusula: Karar Destek için CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme Sistemi"
+type: software
+authors:
+  - family-names: "Coşar"
+    given-names: "Mehmet Ömer"
+    affiliation: "Karabük Üniversitesi"
+  - family-names: "Akkaya"
+    given-names: "Kezban Gizem"
+    affiliation: "Karabük Üniversitesi"
+  - family-names: "Bayram"
+    given-names: "Rüveyda"
+    affiliation: "Karabük Üniversitesi"
+abstract: "Çorlu (Tekirdağ) için CBS ve makine öğrenmesi tabanlı arsa değerleme karar destek sistemi. CME434 Coğrafi Bilgi Sistemleri (BSM419) dersi final projesi. Danışman: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab"
+license: MIT

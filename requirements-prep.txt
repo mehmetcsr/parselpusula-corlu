@@ -1,0 +1,6 @@
+# Veri hazirlama (GEE, OSM, rapor) icin ek paketler: pip install -r requirements-prep.txt
+-r requirements.txt
+earthengine-api
+requests
+python-docx
+tabulate

@@ -1,0 +1,42 @@
+{
+  "model_surumu": "v001",
+  "model": "LightGBM",
+  "tarih": "2026-12-20 17:14",
+  "referans_parsel": {
+    "area_m2": 609.0,
+    "imar": "Konut",
+    "emsal": 0.0,
+    "gabari": 0.0,
+    "tapu_must": 1
+  },
+  "alan_medyan_tl_m2": 10290.294921875,
+  "hucre_sayisi": 454614,
+  "cozunurluk_m": 30,
+  "vmin": 5914.68408203125,
+  "vmax": 19585.351249999992,
+  "index_vmin": 57.478271484375,
+  "index_vmax": 190.32837036132807,
+  "bounds_latlon": [
+    [
+      41.00031686824953,
+      27.607600227113426
+    ],
+    [
+      41.22838780179609,
+      28.027786804539744
+    ]
+  ],
+  "deger_sinifi_esikleri": [
+    7656.230859375,
+    9442.812695312501,
+    11237.854296875,
+    13479.2875
+  ],
+  "deger_siniflari": [
+    "Çok düşük",
+    "Düşük",
+    "Orta",
+    "Yüksek",
+    "Çok yüksek"
+  ]
+}

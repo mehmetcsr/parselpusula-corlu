@@ -1,0 +1,40 @@
+{
+  "indirme_tarihi": "2026-12-18",
+  "kaynak": "OpenStreetMap katkicilari (ODbL), Overpass API",
+  "sinir_kaynagi": "Nominatim / OpenStreetMap",
+  "bbox_SWNE": "40.9726102,27.582730299999998,41.2558017,28.053340000000002",
+  "katmanlar": {
+    "center": {
+      "adet": 1,
+      "aciklama": "ilce merkezi"
+    },
+    "mainroad": {
+      "adet": 952,
+      "aciklama": "ana yollar"
+    },
+    "transit": {
+      "adet": 184,
+      "aciklama": "toplu tasima"
+    },
+    "school": {
+      "adet": 104,
+      "aciklama": "okullar"
+    },
+    "hospital": {
+      "adet": 50,
+      "aciklama": "hastaneler"
+    },
+    "park": {
+      "adet": 139,
+      "aciklama": "parklar"
+    },
+    "industry": {
+      "adet": 229,
+      "aciklama": "sanayi alanlari / OSB"
+    },
+    "river": {
+      "adet": 717,
+      "aciklama": "nehir/dere"
+    }
+  }
+}
