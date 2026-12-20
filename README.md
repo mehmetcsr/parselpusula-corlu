@@ -92,3 +92,4 @@ Google Dynamic World (CC BY 4.0). Atıf için `CITATION.cff`.
 
 - Mehmet Ömer Coşar (2210-2050-04): sistem mimarisi, makine öğrenmesi modelleri, Streamlit uygulaması, GitHub ve Zenodo yayını, rapor derleme.
 - Rüveyda Bayram (2210-2050-06): uzaktan algılama ve mekânsal analiz kodlarının kontrolü, koordinat sistemi düzeltmeleri, GEE çalışma alanı ve veri sözlüğü güncellemeleri.
+- Kezban Gizem Akkaya (2210-2050-65): ilan verisi toplama ve doğrulama, imar ve tapu bilgilerinin girilmesi.
