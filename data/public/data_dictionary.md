@@ -4,7 +4,7 @@ Calisma alani: Çorlu (Tekirdağ). Koordinat sistemi: EPSG:4326 (enlem/boylam), 
 Toplam parsel: 300. Modelde kullanilan oznitelik sayisi: 27.
 
 Uzaktan algilama oznitelikleri her nokta icin yaricapi 300 m olan dairenin ortalamasidir.
-Mesafeler EPSG:32636'da, en yakin objeye (cizgi/poligonlarda 25 m araliklarla yogunlastirilmis kose noktalarina) hesaplanir.
+Mesafeler EPSG:32635'da, en yakin objeye (cizgi/poligonlarda 25 m araliklarla yogunlastirilmis kose noktalarina) hesaplanir.
 
 | Sutun | Aciklama | Birim | Kaynak / Tarih / Cozunurluk |
 |---|---|---|---|
@@ -36,6 +36,7 @@ Mesafeler EPSG:32636'da, en yakin objeye (cizgi/poligonlarda 25 m araliklarla yo
 | d_hospital | En yakin hastane/klinik | m | OpenStreetMap, 2026-12-18 |
 | d_park | En yakin park/bahce | m | OpenStreetMap, 2026-12-18 |
 | d_river | En yakin nehir/dere/kanal | m | OpenStreetMap, 2026-12-18 |
+| d_industry | En yakin sanayi alanina / OSB'ye mesafe | m | OpenStreetMap, 2026-12-18 |
 
 Ham ilan metinleri, URL'ler, Ilan No, satici bilgisi bu depoda YOKTUR (kurs kurali).
 SHP dosyasinda sutun adlari 10 karakterle sinirlidir: ilan_tarihi -> ilan_tar, imar_durumu -> imar_dur.
