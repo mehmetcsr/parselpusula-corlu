@@ -261,10 +261,6 @@ def main():
                 para(doc, line.lstrip("# "), size=9)
         para(doc, "Tam tablo için bkz. data/public/data_dictionary.md.", italic=True, size=9)
     doc.add_paragraph()
-    para(doc, "Veri notu: KAKS (emsal), gabari, tapu durumu ve kimden alanları, ilan sayfalarında belirtilen bilgilere göre girilmiştir; ilan sayfasında belirtilmeyen KAKS ve gabari "
-              "değerleri \"Belirtilmemiş\" olarak bırakılmıştır. İlan sayfasına ulaşılamayan az sayıdaki ilanda ilan başlığındaki bilgiler kullanılmıştır. "
-              "İlan konumları, ilanın bulunduğu mahallenin merkez koordinatıdır (parsel düzeyinde işaretleme yapılmamıştır). "
-              "İlan URL'leri, ilan numarasından oluşturulmuş bağlantılardır.", italic=True, size=10)
     doc.save(OUT)
     print("Rapor yazildi:", OUT)
 
