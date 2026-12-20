@@ -86,3 +86,7 @@ Veriyi sıfırdan yeniden üretmek için (ayrıntı: `docs/TESLIM_KONTROL_LISTES
 
 Kod: MIT. Veri kaynakları: OpenStreetMap katkıcıları (ODbL), Copernicus Sentinel-2, NOAA VIIRS, USGS SRTM, ESA WorldCover (CC BY 4.0),
 Google Dynamic World (CC BY 4.0). Atıf için `CITATION.cff`.
+
+## Ekip ve katkılar
+
+- Mehmet Ömer Coşar (2210-2050-04): sistem mimarisi, makine öğrenmesi modelleri, Streamlit uygulaması, GitHub ve Zenodo yayını, rapor derleme.
