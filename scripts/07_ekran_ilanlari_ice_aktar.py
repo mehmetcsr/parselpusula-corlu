@@ -78,6 +78,8 @@ def main():
     # --- KAKS / gabari / tapu / kimden: once ilan basligindan okunanlar (data/raw/baslik_bilgi.csv)
     bi = pd.read_csv(RAW_BASLIK, encoding="utf-8-sig", dtype={"ilan_no": str}).drop_duplicates("ilan_no").set_index("ilan_no") \
         if RAW_BASLIK.exists() else pd.DataFrame(columns=["kaks_emsal", "gabari", "tapu_durumu", "kimden"])
+    DETAY = C.RAW_DIR / "detay_bilgi.csv"
+    dt = pd.read_csv(DETAY, encoding="utf-8-sig", dtype=str).drop_duplicates("ilan_no").set_index("ilan_no") if DETAY.exists() else pd.DataFrame()
     for c in ("kaks_emsal", "gabari", "tapu_durumu", "kimden"):
         v = df["ilan_no"].map(bi[c]) if c in bi.columns else pd.Series(index=df.index, dtype=object)
         has = v.notna() & (v.astype(str).str.strip() != "")
@@ -91,6 +93,11 @@ def main():
             kay[~has] = "tahmin"
         else:
             df[c] = v.where(has, "Sahibinden")        # GECICI VARSAYILAN: elle dogrulanana kadar
+        if c in dt.columns:  # ilan detay sayfasindan dogrulananlar onceliklidir
+            dv = df["ilan_no"].map(dt[c])
+            isd = dv.notna() & (dv.astype(str).str.strip() != "")
+            df[c] = dv.where(isd, df[c])
+            kay[isd] = "detay"
         df[c + "_kaynak"] = kay
     df["konum_kaynagi"] = "mahalle_merkezi"
     cols = ["ilan_no", "ilan_tarihi", "url", "toplama_tarihi", "mahalle", "imar_durumu", "m2", "fiyat_tl",

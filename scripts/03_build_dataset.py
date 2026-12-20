@@ -58,7 +58,7 @@ def load_clean():
         if kp.exists():
             kk = pd.read_csv(kp, encoding="utf-8-sig", dtype={"ilan_no": str}).set_index("ilan_no")
             for c in kk.columns:
-                skor = skor + (df["ilan_no"].astype(str).map(kk[c]) == "baslik").astype(int)
+                skor = skor + (df["ilan_no"].astype(str).map(kk[c]) .isin(["baslik", "detay"])).astype(int)
         if "konum_kaynagi" in df.columns:
             skor = skor + 5 * (df["konum_kaynagi"] == "haritadan_tiklama").astype(int)
         konut = df["imar_durumu"].map(C.normalize_imar) == "Konut"

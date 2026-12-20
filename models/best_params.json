@@ -1,9 +1,9 @@
 {
   "Rastgele Orman (RF)": {
-    "n_estimators": 200,
+    "n_estimators": 400,
     "min_samples_leaf": 8,
-    "max_features": 0.8,
-    "max_depth": 16
+    "max_features": 0.6,
+    "max_depth": 10
   },
   "XGBoost": {
     "subsample": 0.6,
