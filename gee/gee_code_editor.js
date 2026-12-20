@@ -9,7 +9,7 @@ var START = '2026-05-01', END = '2026-09-30';          // Sentinel-2 donemi
 var VSTART = '2025-01-01', VEND = '2025-12-31';         // VIIRS donemi
 var BASE_YEAR = '2018';                                 // yapilasma degisimi icin eski donem
 var transform = [RES, 0, X0, 0, -RES, Y1];
-var region = ee.Geometry.Rectangle([32.57, 41.12, 32.99, 41.54]);
+var region = ee.Geometry.Rectangle([27.6027303, 40.9926102, 28.03334, 41.2358017]);
 
 var s2 = ee.ImageCollection('COPERNICUS/S2_SR_HARMONIZED').filterBounds(region).filterDate(START, END)
   .filter(ee.Filter.lt('CLOUDY_PIXEL_PERCENTAGE', 30));
