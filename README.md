@@ -1,3 +1,4 @@
+
 # ParselPusula: CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme Karar Destek Sistemi
 
 **Proje başlığı:** Karar Destek için CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme Sistemi
@@ -56,7 +57,7 @@ python -m venv .venv
 .venv\Scripts\streamlit run app.py
 ```
 
-Veriyi sıfırdan yeniden üretmek için (ayrıntı: `docs/TESLIM_KONTROL_LISTESI.md`):
+Veriyi sıfırdan yeniden üretmek için (ayrıntı: `docs/TESLIM_REHBERI.md`):
 
 ```powershell
 .venv\Scripts\python scripts\01_osm_download.py          # sınır + OSM katmanları
@@ -76,7 +77,7 @@ Veriyi sıfırdan yeniden üretmek için (ayrıntı: `docs/TESLIM_KONTROL_LISTES
 
 ## Yöntem özeti
 
-1. Çalışma alanı sınırı ve OSM katmanları (Overpass), GEE rasterları (30 m, EPSG:32636).
+1. Çalışma alanı sınırı ve OSM katmanları (Overpass), GEE rasterları (30 m, EPSG:32635).
 2. Öznitelikler: nokta çevresi 300 m disk ortalaması (raster) ve en yakın obje mesafesi (vektör). Eğitim ve uygulama **aynı kodla** (`src/geo.py`) hesaplar.
 3. Global Moran's I ve LISA ile mekânsal özilişki testi.
 4. Model: log(TL/m²) hedefi; 3 km'lik bloklarla GroupKFold + ayrı tutulan test blokları; hiperparametre araması; R² ve RMSE (TL/m²).
@@ -90,3 +91,4 @@ Google Dynamic World (CC BY 4.0). Atıf için `CITATION.cff`.
 ## Ekip ve katkılar
 
 - Mehmet Ömer Coşar (2210-2050-04): sistem mimarisi, makine öğrenmesi modelleri, Streamlit uygulaması, GitHub ve Zenodo yayını, rapor derleme.
+- Rüveyda Bayram (2210-2050-06): uzaktan algılama ve mekânsal analiz kodlarının kontrolü, koordinat sistemi düzeltmeleri, GEE çalışma alanı ve veri sözlüğü güncellemeleri.
