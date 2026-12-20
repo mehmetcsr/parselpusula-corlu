@@ -16,7 +16,7 @@ STUDENTS = [
 ]
 # Teslimden once doldurun (README ve uygulama otomatik kullanir)
 GITHUB_URL = "https://github.com/mehmetcsr/parselpusula-corlu"      # ornek: https://github.com/kullanici/arsa-degerleme
-ZENODO_DOI = ""      # ornek: 10.5281/zenodo.1234567
+ZENODO_DOI = "10.5281/zenodo.25454326"      # ornek: 10.5281/zenodo.1234567
 APP_URL = "https://parselpusula-corlu.streamlit.app"         # ornek: https://arsa-degerleme.streamlit.app
 
 DISCLAIMER = (
