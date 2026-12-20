@@ -15,9 +15,9 @@ STUDENTS = [
     ("Rüveyda Bayram", "2210-2050-06"),
 ]
 # Teslimden once doldurun (README ve uygulama otomatik kullanir)
-GITHUB_URL = ""      # ornek: https://github.com/kullanici/arsa-degerleme
+GITHUB_URL = "https://github.com/mehmetcsr/parselpusula-corlu"      # ornek: https://github.com/kullanici/arsa-degerleme
 ZENODO_DOI = ""      # ornek: 10.5281/zenodo.1234567
-APP_URL = ""         # ornek: https://arsa-degerleme.streamlit.app
+APP_URL = "https://parselpusula-corlu.streamlit.app"         # ornek: https://arsa-degerleme.streamlit.app
 
 DISCLAIMER = (
     "Bu sonuçlar yalnızca yol göstericidir; lisanslı bir değerleme uzmanının "

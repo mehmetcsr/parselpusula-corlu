@@ -12,7 +12,8 @@
 
 | | |
 |---|---|
-| Barındırılan sistem | **[BURAYA UYGULAMA BAĞLANTISINI YAZIN: https://....streamlit.app]** |
+| GitHub deposu | https://github.com/mehmetcsr/parselpusula-corlu |
+| Barındırılan sistem | https://parselpusula-corlu.streamlit.app |
 | Zenodo DOI | [![DOI](https://zenodo.org/badge/DOI/BURAYA-DOI.svg)](https://doi.org/BURAYA-DOI) |
 
 > Sonuçlar yalnızca yol göstericidir; lisanslı bir değerleme uzmanının resmi ekspertizi yerine geçmez.
