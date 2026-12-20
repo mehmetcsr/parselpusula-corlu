@@ -68,7 +68,7 @@ def main():
     ax.set_title(f"LISA kume haritasi (log TL/m2) - Global Moran I = {mi.I:.3f}, p = {mi.p_sim:.3f}")
     ax.legend(loc="lower left", fontsize=8)
     ax.set_aspect("equal")
-    ax.set_xlabel("x (m, EPSG:32636)")
+    ax.set_xlabel(f"x (m, {C.CRS_PROJ})")
     ax.set_ylabel("y (m)")
     fig.tight_layout()
     fig.savefig(C.FIG_DIR / "lisa_map.png", dpi=150)
